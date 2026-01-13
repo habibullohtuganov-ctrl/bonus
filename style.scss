@@ -1,0 +1,26 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.all{
+    width: 1200px;
+    margin: auto;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .all1{
+        display: flex;
+        gap: 50px;
+        align-items: center;
+    }
+    .all1 button{
+        padding: 10px 30px;
+        color: white;
+        border: none;
+        border-radius: 9px;
+        background-color: rgba(96, 138, 245, 1);
+    }
+}
